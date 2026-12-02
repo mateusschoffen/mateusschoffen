@@ -5,21 +5,27 @@ on:
     - cron: "0 */12 * * *" # every 12 hours
   workflow_dispatch:
 
+# Read-only by default; only the job that publishes the SVGs to the `output` branch can write.
 permissions:
-  contents: write
+  contents: read
 
 jobs:
   build:
     runs-on: ubuntu-latest
+    timeout-minutes: 10
+    permissions:
+      contents: write
     steps:
-      - uses: Platane/snk@v3
+      # Third-party actions are pinned to a full commit SHA, so a moved tag cannot change what runs
+      # with write access. Dependabot proposes updates (.github/dependabot.yml).
+      - uses: Platane/snk@d8f6715049803e982ee5ff501b6b9b7d5deeb09b # v3.5.0
         with:
           github_user_name: ${{ github.repository_owner }}
           outputs: |
             dist/github-snake.svg
             dist/github-snake-dark.svg?palette=github-dark
 
-      - uses: crazy-max/ghaction-github-pages@v4
+      - uses: crazy-max/ghaction-github-pages@df5cc2bfa78282ded844b354faee141f06b41865 # v4.2.0
         with:
           target_branch: output
           build_dir: dist
