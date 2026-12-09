@@ -3,7 +3,7 @@
 ### Hi, I'm Mateus 👋
 
 **Applied AI specialist in Montreal.** I build LLM agents and AI automations that run real business workflows,
-backed by 14 years in IT, R&D project leadership and university teaching.
+backed by 15 years in IT, R&D project leadership and university teaching.
 
 🌐 **Portfolio:** [mateusschoffen.github.io](https://mateusschoffen.github.io/) · 📄 [Résumé](https://mateusschoffen.github.io/resume.html) · 💼 [LinkedIn](https://www.linkedin.com/in/mateus-schoffen) · ✉️ [mateus.schoffen@gmail.com](mailto:mateus.schoffen@gmail.com)
 
