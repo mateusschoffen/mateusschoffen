@@ -2,12 +2,12 @@
 
 ### Hi, I'm Mateus 👋
 
-**Applied AI specialist in Montreal.** I build LLM agents and AI automations that run real business workflows,
-backed by 15 years in IT, R&D project leadership and university teaching.
+**Software implementation, application support and applied AI in Montréal.** I help people adopt new systems and build tools for teams that support them.
+My work spans ERP support, research project delivery, user training and AI automation.
 
 🌐 **Portfolio:** [mateusschoffen.github.io](https://mateusschoffen.github.io/) · 📄 [Résumé](https://mateusschoffen.github.io/resume.html) · 💼 [LinkedIn](https://www.linkedin.com/in/mateus-schoffen) · ✉️ [mateus.schoffen@gmail.com](mailto:mateus.schoffen@gmail.com)
 
-**Open to:** AI Solutions / Applied AI Engineer · AI Implementation & Automation · Technical Program Manager (AI) · AI Trainer & LLM Evaluation. Montreal or remote.
+**Open to** software implementation, application support, technical training and automation roles in Canada. Open to relocation with an offer.
 
 ---
 
@@ -19,12 +19,13 @@ backed by 15 years in IT, R&D project leadership and university teaching.
 
 #### 🧭 Background
 
+- 💻 Administrative Assistant, Test Centre at ILSC Education Group in Montréal (Jan 2025 – present). Previously worked there as an IT Support Auxiliary (Oct 2023 – May 2024).
 - 🎓 MSc in Computational Modeling (FURG): dissertation on **machine learning with PCA on EEG brain-activity data**, comparing 8 algorithms on 30k recordings · BSc in Information Systems (URI) · NVIDIA DLI, Deep Learning for CV and CUDA
 - 🔬 Worked on a public COVID-19 data platform for Rio Grande do Sul (FURG with Rio Grande City Hall)
-- 📋 Project Manager & Scrum Master for R&D projects of up to R$1.7M at the EMBRAPII Robotics & Automation unit (iTec/FURG)
-- 👨‍🏫 University professor (algorithms, data structures) and speaker on practical AI
+- 📋 Project Manager, iTec/FURG · EMBRAPII Robotics and Automation (Sep 2021 – May 2024). Coordinated three concurrent R&D projects and reviewed milestones with industry partners.
+- 👨‍🏫 Computer science instructor at Uníntese. I taught my first guest class in August 2023 and joined the faculty on an hourly basis in June 2024.
 - 🏆 Winner of #TogetherVsVirus Canada 2020 · mentor at 10 hackathons
-- 🚀 Founder of BooPixel, a web agency and website platform
+- 🚀 Founded BooPixel in October 2017. Built a Laravel and MySQL portal for clients to manage website changes, plans and payments.
 
 #### 🛠️ Toolbox
 
