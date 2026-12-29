@@ -1,9 +1,10 @@
-<a href="https://mateusschoffen.github.io/"><img src="assets/banner.png" alt="Mateus Schoffen: Technology that works for people" width="100%" /></a>
+<a href="https://mateusschoffen.github.io/"><img src="assets/banner.png" alt="Technology that works for people. Application Support · Software Implementation. mateusschoffen.github.io" width="100%" /></a>
 
 ### Hi, I'm Mateus 👋
 
-**Software implementation, application support and applied AI in Montréal.** I help people adopt new systems and build tools for teams that support them.
-My work spans ERP support, research project delivery, user training and AI automation.
+**Application Support · Software Implementation**
+
+I help teams adopt software and solve everyday problems. In Montréal, I built an exam calendar for three groups of staff. In Brazil, I investigated ERP issues using Python and SQL.
 
 🌐 **Portfolio:** [mateusschoffen.github.io](https://mateusschoffen.github.io/) · 📄 [Résumé](https://mateusschoffen.github.io/resume.html) · 💼 [LinkedIn](https://www.linkedin.com/in/mateus-schoffen) · ✉️ [mateus.schoffen@gmail.com](mailto:mateus.schoffen@gmail.com)
 
@@ -11,10 +12,16 @@ My work spans ERP support, research project delivery, user training and AI autom
 
 ---
 
-#### 🤖 What I'm building
+#### Support and implementation
+
+- **[Setting up NVDA in a computer lab](https://mateusschoffen.github.io/#support-case)** — I configured a screen reader and wrote a setup guide for the next technician. The case includes a keyboard check anyone can try.
+- **[One calendar, three teams](https://mateusschoffen.github.io/#implementation-case)** — I built role-specific views with PHP, JavaScript and MySQL. The case shows how to check a schedule change with fictional data.
+- **[LabReady](https://labready.mateusschoffen.com/)** — Use fictional college data to see which equipment issues could interrupt the next class.
+
+#### Software projects
 
 - **AI change-request assistant**: a Claude agent (Managed Agents, three custom tools) that turns non-technical client requests into scoped, quoted and payable website changes. Prices come from deterministic code, never from the model. Identity is bound to the session, tool calls are idempotent, a client confirms before any side effect, and the flow is tested against a scripted model gateway. Shipped in v0.8.0.
-- **[guarded-quote-agent](https://github.com/mateusschoffen/guarded-quote-agent)** (open source): the same pattern, public. A Claude agent with server-side guardrails, 250+ offline tests and an eval suite of 24 adversarial and multilingual scenarios with deterministic graders. [See it step by step](https://mateusschoffen.github.io/guarded-quote-agent/).
+- **[guarded-quote-agent](https://github.com/mateusschoffen/guarded-quote-agent)** (open source): the same pattern, public. A Claude agent with server-side guardrails, 250+ offline tests and an eval suite of 24 adversarial and multilingual scenarios with deterministic graders. The [model evaluation](https://github.com/mateusschoffen/guarded-quote-agent/blob/main/evals/results/latest.md) is pending. [See it step by step](https://mateusschoffen.github.io/guarded-quote-agent/).
 - **AI-native engineering**: I ship Django, React/TypeScript and Laravel products with AI coding agents under team-grade guardrails: issue → PR, Conventional Commits, CI quality gates, Trivy and Dependabot, and code review.
 
 #### 🧭 Background
